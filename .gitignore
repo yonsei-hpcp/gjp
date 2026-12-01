@@ -1,0 +1,22 @@
+# Build outputs
+build/
+
+# libcudf and micromamba, installed by third_party/prepare_libcudf.sh
+third_party/libcudf/
+third_party/.micromamba/
+
+# Datasets (only the preparation script is tracked)
+datasets/*
+!datasets/prepare_datasets.py
+
+# Experiment outputs
+experiments/results/
+experiments/graphs/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor and tool files
+.vscode/
+.nv/
